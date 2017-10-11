@@ -2,3 +2,5 @@
 
 10/9/17: Worked with James and Dylan on Unreal tutorials/blueprint/3-d modeling.
 
+10/11/17: Worked with Dylan and James. Played/tested with lighting and fire in addition to more modeling.
+

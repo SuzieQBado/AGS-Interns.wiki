@@ -1,1 +1,0 @@
-10/11/17: Worked on Unreal "Level Designer Quick Start" Tutorial. Made a custom mini-scene with lights.

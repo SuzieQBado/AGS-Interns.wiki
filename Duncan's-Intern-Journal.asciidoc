@@ -4,3 +4,4 @@
 
 10/11/17: Worked with Dylan and James. Played/tested with lighting and fire in addition to more modeling.
 
+10/20/17: No more Dylan or James all alone :(. Level designed in the unreal engine also using particle/lighting effects
